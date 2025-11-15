@@ -1,0 +1,60 @@
+{
+  "mcpServers": {
+    "awful_mcp": {
+      "command": "${EXECUTABLE_PATH}/awful_mcp",
+      "description": "Developer tools MCP server with Nushell, search, replace, git, cargo, and AST tools",
+      "tools": {
+        "nushell": [
+          "nu.run",
+          "nu.json",
+          "nu.ls",
+          "nu.open",
+          "nu.save",
+          "nu.str_contains",
+          "nu.str_replace",
+          "nu.ps",
+          "nu.sys",
+          "nu.find_by_extension",
+          "nu.recent_files",
+          "nu.large_files",
+          "nu.code_stats",
+          "nu.grep_stats",
+          "nu.dir_tree"
+        ],
+        "process": [
+          "process.run"
+        ],
+        "filesystem": [
+          "fs.read_text",
+          "fs.write_text",
+          "fs.append_text",
+          "fs.list",
+          "fs.glob"
+        ],
+        "search": [
+          "search.rg",
+          "search.fd"
+        ],
+        "replace": [
+          "replace.ruplacer"
+        ],
+        "git": [
+          "git.status",
+          "git.diff",
+          "git.add",
+          "git.commit",
+          "git.push"
+        ],
+        "cargo": [
+          "cargo.build",
+          "cargo.test",
+          "cargo.fmt",
+          "cargo.clippy"
+        ],
+        "ast": [
+          "ast.grep"
+        ]
+      }
+    }
+  }
+}
